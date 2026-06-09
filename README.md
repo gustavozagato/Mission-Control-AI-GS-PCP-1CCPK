@@ -36,13 +36,10 @@ Pré-requisitos: Ter o Python instalado na máquina. Nenhuma biblioteca externa 
 
 1. Faça o clone deste repositório:
 ```bash
-git clone [https://github.com/seu-usuario/nome-do-repositorio.git](https://github.com/seu-usuario/nome-do-repositorio.git)
+git clone https://github.com/gustavozagato/Mission-Control-AI-GS-PCP-1CCPK.git
 ```
 
-2. Acesse a pasta do projeto via terminal:
-```bash
-cd nome-do-repositorio
-```
+2. Acesse a pasta do projeto via terminal
 
 3. Execute o script principal:
 ```bash
